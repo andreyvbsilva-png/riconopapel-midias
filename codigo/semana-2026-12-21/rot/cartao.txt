@@ -1,0 +1,7 @@
+@1
+[s=hook] Mesmo salário. Quem estoura o cartão? Ganha o round quem gasta menos.
+[s=r1] Round um. Compra por impulso. [r=L] Parece Rico: {dois mil e trezentos|!R$ 2.300} por mês. [r=R] É Rico no Papel: {mil e cinquenta.|R$ 1.050.} [r=win] Round dele. [r=s1] Ele espera {quarenta e oito horas|48 horas} antes de comprar. [r=s2] Cinco compras de {duzentos e cinquenta|R$ 250} não passam da espera.
+[s=r2] Round dois. Assinaturas. [r=L] {Quatrocentos|!R$ 400} contra [r=R] {cento e cinquenta.|R$ 150.} [r=win] Round dele. [r=s1] Cancelou cinco de {cinquenta reais.|R$ 50.}
+@2
+[s=tang] [r=a] São {mil e quinhentos|R$ 1.500} por mês. [r=b] {Cinquenta reais|R$ 50} por dia, menos que um delivery. [r=c] Em um ano, {dezoito mil.|+R$ 18.000.}
+[s=frase] O cartão é o mesmo. [r=b] Muda quem espera dois dias. [s=cta] Qual compra sua não aguentava {quarenta e oito horas?|48 horas?} Comenta. E segue, que toda semana tem luta nova.

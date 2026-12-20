@@ -1,0 +1,7 @@
+@1
+[s=hook] Mesmo salário. Quem volta do feriadão devendo? Ganha o round quem gasta menos.
+[s=r1] Round um. Escola e saúde. [r=L] [r=R] {Seis mil e quatrocentos|R$ 6.400} dos dois lados. [r=win] Empate. [r=s1] O que não dá pra cortar, ele não corta.
+[s=r2] Round dois. Fim de semana e lazer. [r=L] Parece Rico: {mil e quinhentos|!R$ 1.500} por mês. [r=R] É Rico no Papel: {oitocentos.|R$ 800.} [r=win] Round dele. [r=s1] Ele sai todo fim de semana. [r=s2] Só tem teto: duas saídas de {trezentos e cinquenta|R$ 350} a menos.
+@2
+[s=tang] [r=a] São {setecentos|R$ 700} por mês. [r=b] Em um ano, {oito mil e quatrocentos.|+R$ 8.400.} [r=c] Quase o IPVA, o IPTU e a matrícula de janeiro.
+[s=frase] O feriado é o mesmo. [r=b] Muda quem definiu o teto antes. [s=cta] Qual é o teto do seu fim de semana? Comenta. E segue, que toda semana tem luta nova.
