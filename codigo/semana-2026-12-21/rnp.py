@@ -234,9 +234,14 @@ def c_hook(im, d, c, p):
     d.line([(540, 540), (540, 700)], fill=INK, width=4); d.line([(540, 840), (540, 1010)], fill=INK, width=4)
     d.ellipse([490, 720, 590, 820], fill=INK); ctext(d, 540, 738, "x", F(56), PAPER)
     nome(d, 'L', 95 + l.width / 2, 968, 26); nome(d, 'R', W - 95 - r.width / 2, 968, 26)
-    for cx in (95 + l.width / 2, W - 95 - r.width / 2):
+    nums = c.get('nums')
+    for side, cx in (('L', 95 + l.width / 2), ('R', W - 95 - r.width / 2)):
         ctext(d, cx, 1030, c.get('sal', "R$ 25.000"), F(54)); ctext(d, cx, 1094, "por mês", F(28, False), GREY)
-    y0, y1 = boxlines(d, c['q'], 80, 1330)
+        if nums and side in p:   # numero da abertura: entra crescendo nos primeiros 3 segundos
+            t, col = pre(nums[side][0]); e = ease(p[side]); f = F(int(44 + 26 * e)); w = tw(t, f) + 44; hh = f.size + 30; yb = 1150
+            d.rectangle([cx - w / 2 + 8, yb + 8, cx + w / 2 + 8, yb + hh + 8], fill=INK); d.rectangle([cx - w / 2, yb, cx + w / 2, yb + hh], fill=CARD, outline=col, width=5)
+            ctext(d, cx, yb + 12, t, f, col); ctext(d, cx, yb + hh + 18, nums[side][1], fit(nums[side][1], 26, 440, False), GREY)
+    y0, y1 = boxlines(d, c['q'], 80, 1440 if nums else 1330)
     if c.get('regra'): ctext(d, 540, y1 + 44, c['regra'], F(36), INK)
 def c_round(im, d, c, p):
     f = F(30); w = tw(c['pill'], f); d.rectangle([540 - w / 2 - 22, 312, 540 + w / 2 + 22, 366], fill=INK); ctext(d, 540, 322, c['pill'], f, PAPER)

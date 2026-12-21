@@ -1,0 +1,7 @@
+@1
+[s=hook] Mesmo salário. [r=L] Fim de semana de um: {mil seiscentos e oitenta|!R$ 1.680} por mês. [r=R] Do outro: {novecentos e oitenta.|R$ 980.} Quem volta do feriadão devendo?
+[s=r1] Round um. Jantar fora. [r=L] Parece Rico: {mil e cinquenta|!R$ 1.050} por mês. [r=R] É Rico no Papel: {setecentos.|R$ 700.} [r=win] Round dele. [r=s1] Ele sai todo fim de semana. [r=s2] Só que é um jantar de {trezentos e cinquenta|R$ 350} a menos no mês.
+[s=r2] Round dois. Delivery no fim de semana. [r=L] {Seiscentos e trinta|!R$ 630} contra [r=R] {duzentos e oitenta.|R$ 280.} [r=win] Round dele. [r=s1] Cinco pedidos de {setenta reais|R$ 70} a menos.
+@2
+[s=tang] [r=a] São {setecentos|R$ 700} por mês. [r=b] Em um ano, {oito mil e quatrocentos.|+R$ 8.400.} [r=c] Quase o IPVA, o IPTU e a matrícula de janeiro.
+[s=frase] O feriado é o mesmo. [r=b] Muda quem definiu o teto antes. [s=cta] Qual é o teto do seu fim de semana? Comenta. E segue, que toda semana tem luta nova.
