@@ -1,0 +1,7 @@
+@1
+[s=hook] Mesmo salário. [r=L] No dia cinco, o de um já tem {três mil e duzentos|!R$ 3.200} de dono. [r=R] O do outro: {dois mil e seiscentos.|R$ 2.600.} Quem tem dinheiro no dia vinte?
+[s=r1] Round um. Fatura do cartão. [r=L] Parece Rico: {mil e trezentos.|!R$ 1.300.} [r=R] É Rico no Papel: {novecentos.|R$ 900.} [r=win] Round dele. [r=s1] Ele parou de parcelar compra pequena. [r=s2] Quatro compras de {cem reais|R$ 100} a menos.
+[s=r2] Round dois. Parcelas e carnês. [r=L] {Quatrocentos|!R$ 400} contra [r=R] {duzentos.|R$ 200.} [r=win] Round dele. [r=s1] Ele quitou o carnê da loja antes de comprar de novo.
+@2
+[s=tang] [r=a] Aluguel e contas, os dois pagam {mil e quinhentos.|R$ 1.500.} [r=b] Pro Parece Rico sobram {trezentos reais:|R$ 300:} {doze|!R$ 12} por dia, um salgado. [r=c] Pro outro, {novecentos:|R$ 900:} {trinta e seis|+R$ 36} por dia, um almoço.
+[s=frase] O salário é o mesmo. [r=b] Muda quanto já chega com dono. [s=cta] Quanto do seu salário já tem dono? Comenta. E segue, que toda semana tem luta nova.

@@ -1,0 +1,7 @@
+@1
+[s=hook] Mesmo salário. [r=L] Cinco dias de praia de um: {três mil e quinhentos|!R$ 3.500} em dez vezes. [r=R] Do outro: {dois mil e duzentos,|R$ 2.200,} à vista. Quem volta da praia devendo?
+[s=r1] Round um. Hospedagem. [r=L] Parece Rico: {dois mil.|!R$ 2.000.} [r=R] É Rico no Papel: {mil e trezentos.|R$ 1.300.} [r=win] Round dele. [r=s1] É a mesma pousada. [r=s2] Ele reservou três meses antes: {setecentos|R$ 700} a menos.
+[s=r2] Round dois. Gasto na praia. [r=L] {Mil e quinhentos|!R$ 1.500} contra [r=R] {novecentos.|R$ 900.} [r=win] Round dele. [r=s1] Almoço do mercado, jantar fora. [r=s2] {Cento e vinte|R$ 120} a menos por dia.
+@2
+[s=tang] [r=a] São {mil e trezentos|R$ 1.300} a menos na mesma praia. [r=b] E ele pagou à vista: guardou {duzentos reais|R$ 200} por mês desde fevereiro. Um delivery a menos por semana. [r=c] O outro paga dez parcelas de {trezentos e cinquenta,|!R$ 350,} até outubro.
+[s=frase] A praia é a mesma. [r=b] Muda quem começou em fevereiro. [s=cta] Sua viagem já está paga? Comenta. E segue, que toda semana tem luta nova.

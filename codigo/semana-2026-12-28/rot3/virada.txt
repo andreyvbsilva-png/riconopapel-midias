@@ -1,0 +1,7 @@
+@1
+[s=hook] Mesmo salário. [r=L] A virada de um: {novecentos e cinquenta|!R$ 950} no cartão. [r=R] A do outro: {trezentos e cinquenta.|R$ 350.} Quem começa o ano devendo?
+[s=r1] Round um. Roupa e festa. [r=L] Parece Rico: {seiscentos reais.|!R$ 600.} [r=R] É Rico no Papel: {duzentos e cinquenta.|R$ 250.} [r=win] Round dele. [r=s1] Ele também vai de branco. [r=s2] Só que com a roupa que já tinha: {trezentos e cinquenta|R$ 350} a menos.
+[s=r2] Round dois. Ceia e bebida. [r=L] {Trezentos e cinquenta|!R$ 350} contra [r=R] {cem reais.|R$ 100.} [r=win] Round dele. [r=s1] Cada convidado levou um prato.
+@2
+[s=tang] [r=a] São {seiscentos reais|R$ 600} a menos na virada. [r=b] Em janeiro, isso é {vinte reais|R$ 20} por dia: um almoço. [r=c] O outro parcelou em cinco vezes de {cento e noventa.|!R$ 190.}
+[s=frase] A virada é a mesma. [r=b] Muda quem paga até maio. [s=cta] Quanto vai custar a sua virada? Comenta. E segue, que toda semana tem luta nova.
