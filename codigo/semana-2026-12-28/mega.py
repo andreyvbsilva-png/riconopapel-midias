@@ -43,5 +43,39 @@ def planob():   # SEX 01/01 12h: uma hora depois do sorteio das 11h
     _tabela("out/2027-01-01-plano-b-6-mil-em-2027.mp4", [("NÃO GANHOU NA MEGA?", 0), ("PLANO B: R$ 6 MIL EM 2027", 1)], vals,
             ["Janeiro: 1 delivery a menos", "por semana (4 x R$ 70).", "Cada mês: + R$ 40. É um lanche", "de R$ 10 a menos por semana."], ("bg/326677.mp4", 9.0, 1920, 0), T2, "w_mega_planob")
 
+def _lista(nome, titulo, faixa, dados, escuro_cx, pergunta, rodape, fundo, trilha, wd, esc=0.45):
+    """dados = [(grande, pequeno, direita)]: tabela de 6 ou 7 linhas que o publico confere."""
+    def des(im, d):
+        tag(d, 240); y0, y1 = boxlines(d, titulo, 60, 380)
+        f = F(30); w = tw(faixa, f); d.rectangle([540 - w / 2 - 22, y1 + 18, 540 + w / 2 + 22, y1 + 64], fill=YEL, outline=INK, width=3); ctext(d, 540, y1 + 25, faixa, f, INK)
+        y = y1 + 84; RH = 88 if len(dados) > 6 else 98
+        for g, s, r in dados:
+            caixa(d, 80, y, 1000, y + RH, s=6); d.text((104, y + (8 if RH == 88 else 12)), g, font=F(42), fill=INK)
+            d.text((104, y + (56 if RH == 88 else 62)), s, font=F(22, False), fill=GREY)
+            f = F(40); d.text((976 - tw(r, f), y + (22 if RH == 88 else 27)), r, font=f, fill=RED)
+            y += RH + 10
+        y += 4; caixa(d, 80, y, 1000, y + 128, fill=INK); ctext(d, 540, y + 14, escuro_cx[0], fit(escuro_cx[0], 40, 860), PAPER); ctext(d, 540, y + 68, escuro_cx[1], fit(escuro_cx[1], 38, 860), YEL)
+        a0, a1 = boxlines(d, [(pergunta, 0)], 42, y + 128 + 74, fill=GREEN, pad=30, maxw=860)
+        nota(d, a1 + 20, rodape)
+    real(nome, [fundo], des, trilha, wd, escuro=esc)
+
+B = 1_000_000_000
+def dura():     # QUI 31/12 12h: o bilhao vira tempo de vida
+    linhas = [(500, "um jantar a dois"), (1000, "uma diária de resort"), (5000, "um celular novo"), (10000, "uma viagem"), (50000, "um carro usado"), (100000, "um carro zero")]
+    anos = [round(B / v / 365) for v, _ in linhas]; assert anos == [5479, 2740, 548, 274, 55, 27]
+    dados = [(f"R$ {br(v)} por dia", t, f"{br(a)} anos") for (v, t), a in zip(linhas, anos)]
+    _lista("out/2026-12-31-quanto-tempo-dura-1-bilhao.mp4", [("QUANTO TEMPO DURA", 0), ("R$ 1 BILHÃO?", 1)], "Gastando todo dia, sem repor.", dados,
+           ("UM CARRO ZERO POR DIA:", "o dinheiro dura 27 anos."), "Quanto você gastaria por dia? Comenta.", "Prêmio estimado, pode ser dividido. Sem rendimento na conta.",
+           ("bg/134014.mp4", 12.0, 1920, 0), T2, "w_mega_dura")
+
+def salarios():  # TER 29/12 19h: a pessoa acha o proprio salario na tabela
+    linhas = [(2000, "começando quando ainda existiam neandertais"), (3500, "começando na última Era do Gelo"), (5000, "começando na Idade da Pedra"),
+              (10000, "começando antes das pirâmides"), (25000, "começando no tempo dos faraós"), (50000, "começando no Império Romano"), (100000, "começando antes de Cabral chegar")]
+    anos = [round(B / (v * 12)) for v, _ in linhas]; assert anos == [41667, 23810, 16667, 8333, 3333, 1667, 833] and 2027 - 833 == 1194 < 1500 and 2027 - 1667 == 360 < 476
+    dados = [(f"R$ {br(v)}", t, f"{br(a)} anos") for (v, t), a in zip(linhas, anos)]
+    _lista("out/2026-12-29-anos-de-salario-em-1-bilhao.mp4", [("QUANTOS ANOS DE SALÁRIO", 0), ("CABEM EM R$ 1 BILHÃO?", 1)], "Ache o seu salário.", dados,
+           ("COM SALÁRIO DE R$ 3.500:", "23.810 anos guardando tudo."), "Qual é a sua linha? Comenta.", "Salário inteiro guardado. Sem 13º e sem rendimento.",
+           ("bg/14628.mp4", 2.0, 1920, 0), T1, "w_mega_sal", esc=0.55)
+
 if __name__ == '__main__':
     for a in sys.argv[1:]: globals()[a]()
