@@ -41,7 +41,7 @@ def chance():   # QUA 30/12 12h: tabela que o publico confere
 def planob():   # SEX 01/01 12h: uma hora depois do sorteio das 11h
     vals = [280 + 40 * i for i in range(12)]; assert sum(vals) == 6000 == 1000 * 6 and 4 * 70 == 280 and 4 * 10 == 40
     _tabela("out/2027-01-01-plano-b-6-mil-em-2027.mp4", [("NÃO GANHOU NA MEGA?", 0), ("PLANO B: R$ 6 MIL EM 2027", 1)], vals,
-            ["Janeiro: 1 delivery a menos", "por semana (4 x R$ 70).", "Cada mês: + R$ 40. É um lanche", "de R$ 10 a menos por semana."], ("bg/326677.mp4", 9.0, 1920, 0), T2, "w_mega_planob")
+            ["Janeiro: 1 delivery a menos", "por semana (4 x R$ 70).", "Cada mês: + R$ 40. É um lanche", "de R$ 10 a menos por semana."], ("bg/326677.mp4", 8.0, 1920, 0), T2, "w_mega_planob")
 
 def _lista(nome, titulo, faixa, dados, escuro_cx, pergunta, rodape, fundo, trilha, wd, esc=0.45):
     """dados = [(grande, pequeno, direita)]: tabela de 6 ou 7 linhas que o publico confere."""

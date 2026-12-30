@@ -50,7 +50,7 @@ def s2000():    # SEX 01/01 19h
             ("CARTÃO", "R$ 500|por mês", 1, "R$ 440|por mês", 2), ("GASTA NO MÊS", "R$ 2.000|ao todo", 1, "R$ 1.600|ao todo", 2),
             ("GUARDA", "Se sobrar:|R$ 0", 1, "R$ 400 no dia|que recebe", 2), ("EM 1 ANO", "R$ 0|guardado", 1, "R$ 4.800|guardados", 2)]
     assert 220 + (200 - 80) + (500 - 440) == 400 == 2000 - 1600 and 400 * 12 == 4800 and 20 * 10 == 200 and 8 * 10 == 80
-    _split("out/2027-01-01-parece-rico-x-rico-no-papel-2000.mp4", rows, [("bg/307090.mp4", 0.6, 1920, 0, 0.78, 600), ("bg/197530.mp4", 3.0, 1920, 0)], T2, "w3_s2000", "EM 1 ANO", pergunta=PERG)
+    _split("out/2027-01-01-parece-rico-x-rico-no-papel-2000.mp4", rows, [("bg/307090.mp4", 0.0, 1920, 0, 0.78, 600), ("bg/197530.mp4", 3.0, 1920, 0)], T2, "w3_s2000", "EM 1 ANO", pergunta=PERG)
 def s5000():    # SAB 02/01 19h
     rows = [("SALÁRIO", "R$ 5.000", 0, "R$ 5.000", 0), ("CARRO", "0 km, parcela|de R$ 1.400", 1, "Usado, parcela|de R$ 800", 2), ("DELIVERY", "3 por semana:|R$ 720", 1, "1 por semana:|R$ 240", 2),
             ("CARTÃO", "R$ 1.400|por mês", 1, "R$ 1.180|por mês", 2), ("GASTA NO MÊS", "R$ 5.000|ao todo", 1, "R$ 3.700|ao todo", 2),
@@ -62,7 +62,7 @@ def casal():    # DOM 03/01 12h
             ("CARTÃO", "R$ 2.000|por mês", 1, "R$ 1.700|por mês", 2), ("GASTAM NO MÊS", "R$ 7.000|ao todo", 1, "R$ 6.000|ao todo", 2),
             ("GUARDAM", "Se sobrar:|R$ 0", 1, "R$ 1.000 no dia|que recebem", 2), ("EM 1 ANO", "R$ 0|guardado", 1, "R$ 12.000|guardados", 2)]
     assert (1600 - 1300) + (800 - 400) + (2000 - 1700) == 1000 == 7000 - 6000 and 1000 * 12 == 12000 and 4 * 200 == 800 and 2 * 200 == 400
-    _split("out/2027-01-03-casal-parece-rico-x-rico-no-papel-7000.mp4", rows, [("bg/238823.mp4", 2.0, 1920, 0, 0.5, 520), ("bg/368623.mp4", 0.3, 1920, 0, 0.55, 420)], T2, "w3_casal", "EM 1 ANO",
+    _split("out/2027-01-03-casal-parece-rico-x-rico-no-papel-7000.mp4", rows, [("bg/238823.mp4", 2.0, 1920, 0, 0.5, 520), ("bg/197530.mp4", 12.0, 1920, 0)], T2, "w3_casal", "EM 1 ANO",
            pergunta=[("Manda pra quem divide", 0), ("as contas com você.", 0)])
 if __name__ == '__main__':
     for a in sys.argv[1:]: globals()[a]()
